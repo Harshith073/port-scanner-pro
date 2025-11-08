@@ -1,0 +1,5 @@
+# Port Scanner Pro - Requirements
+# This tool uses only Python standard library modules
+# No external dependencies required
+
+# Python >= 3.6
